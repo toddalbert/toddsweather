@@ -20,14 +20,30 @@ nav ul a {
 	color: #303030;
 }
 
+.intro {
+	margin-top: 1em;
+}
+.byline {
+	font-size: 14px;
+	color: #555;
+	margin-top: 0.5em;
+}
+.byline a {
+	color: #303030;
+	font-weight: 500;
+}
 .footer {
 	font-size: 12px;
 	text-align: center;
+	color: #555;
 	padding: 40px 0 20px;
+	border-top: 1px solid #cfcfcf;
+	margin-top: 2em;
 }
 .footer p {
 	margin-bottom: 0.5em;
 }
-	.intro {
-		margin-top: 1em;
-	}
+.footer a {
+	color: #303030;
+	font-weight: 500;
+}

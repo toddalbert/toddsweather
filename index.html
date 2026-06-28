@@ -5,27 +5,13 @@
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<title>Todd's Weather: US and regional Weather</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="description" content="A live US, regional, and tropical weather dashboard from NOAA / National Weather Service imagery — curated by Todd Albert (toddalbert.com)." />
 	<link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 	<!--Import Google Icon Font-->
 	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 	<!-- Compiled and minified Materialize CSS -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/css/materialize.min.css">
-	<link rel="stylesheet" href="dark.css?rev=b" type="text/css" />
-	<script>
-		(function (i, s, o, g, r, a, m) {
-			i['GoogleAnalyticsObject'] = r;
-			i[r] = i[r] || function () {
-				(i[r].q = i[r].q || []).push(arguments)
-			}, i[r].l = 1 * new Date();
-			a = s.createElement(o),
-				m = s.getElementsByTagName(o)[0];
-			a.async = 1;
-			a.src = g;
-			m.parentNode.insertBefore(a, m)
-		})(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-		ga('create', 'UA-37250695-1', 'toddsweather.com');
-		ga('send', 'pageview');
-	</script>
+	<link rel="stylesheet" href="dark.css?rev=c" type="text/css" />
 </head>
 
 <body>
@@ -34,21 +20,25 @@
 			<!-- /end .mast -->
 			<nav>
 				<div class="nav-wrapper">
-					<span class="brand-logo">
+					<a href="https://www.toddalbert.com/" class="brand-logo" title="Todd Albert — toddalbert.com">
 						<img alt="ToddsWeather.com" src="images/toddsweather-logo.png" />
-					</span>
+					</a>
 					<ul id="nav-mobile" class="right hide-on-med-and-down">
+						<li><a href="https://www.toddalbert.com/">toddalbert.com</a></li>
 						<li><a href="https://www.linkedin.com/in/toddalbert/">LinkedIn</a></li>
-						<li><a href="http://www.flickr.com/earthclimate">Flickr</a></li>
+						<li><a href="https://www.flickr.com/earthclimate">Flickr</a></li>
 						<li><a href="https://www.instagram.com/todd.albert/">Instagram</a></li>
-						<li><a href="http://twitter.com/toddalbert">Twitter</a></li>
-						<li><a href="http://facebook.com/ToddHAlbert">Facebook</a></li>
+						<li><a href="https://twitter.com/toddalbert">Twitter</a></li>
+						<li><a href="https://facebook.com/ToddHAlbert">Facebook</a></li>
 					</ul>
 				</div>
 			</nav>
 
 			<div class="section intro center">
 				<h1>US, Local, Regional, &amp; Tropical Weather</h1>
+				<p class="byline">Curated live NOAA &amp; National Weather Service imagery &middot;
+					<a href="https://www.toddalbert.com/">a project by Todd Albert</a>
+				</p>
 			</div>
 			<!-- /end .section.intro -->
 
@@ -59,10 +49,10 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Today's National Forecast" src="http://www.wpc.ncep.noaa.gov/noaa/noaad1.gif">
+								<img class="materialboxed" alt="Today's National Forecast" src="https://www.wpc.ncep.noaa.gov/noaa/noaad1.gif">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.wpc.ncep.noaa.gov/" class="card-title">
+								<a href="https://www.wpc.ncep.noaa.gov/" class="card-title">
 									Today's National Forecast</a>
 							</div>
 						</div>
@@ -70,11 +60,11 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Mixed Surface Analysis" src="http://images.intellicast.com/WxImages/CustomGraphic/sfcmap.gif">
+								<img class="materialboxed" alt="US Surface Analysis" src="https://www.wpc.ncep.noaa.gov/sfc/namussfcwbg.gif">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.intellicast.com/National/Surface/Mixed.aspx" class="card-title">
-									Mixed Surface Analysis</a>
+								<a href="https://www.wpc.ncep.noaa.gov/html/sfc2.shtml" class="card-title">
+									US Surface Analysis</a>
 							</div>
 						</div>
 					</div>
@@ -84,22 +74,22 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" src="https://api.weather.com/v2/maps/dynamic?apiKey=e1f10a1e78da46f5b10a1e78da96f525&geocode=38%2C-129&lod=4&product=sat&h=600&w=800&map=satellite" alt="Pacific Infrared Satellite Loop">
+								<img class="materialboxed" src="https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/GEOCOLOR/1250x750.jpg" alt="GOES-West Satellite (Pacific / Western US)">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.wunderground.com/tropical/" class="card-title">
-									Pacific Infrared Satellite Loop</a>
+								<a href="https://www.star.nesdis.noaa.gov/GOES/conus.php?sat=G18" class="card-title">
+									GOES-West Satellite (Pacific)</a>
 							</div>
 						</div>
 					</div>
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" src="https://api.weather.com/v2/maps/dynamic?apiKey=e1f10a1e78da46f5b10a1e78da96f525&geocode=30%2C-65&lod=4&product=sat&h=600&w=800&map=satellite" alt="Atlantic Infrared Satellite Loop">
+								<img class="materialboxed" src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg" alt="GOES-East Satellite (Atlantic / Eastern US)">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.wunderground.com/tropical/" class="card-title">
-									Atlantic Infrared Satellite Loop</a>
+								<a href="https://www.star.nesdis.noaa.gov/GOES/conus.php?sat=G19" class="card-title">
+									GOES-East Satellite (Atlantic)</a>
 							</div>
 						</div>
 					</div>
@@ -109,10 +99,10 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Storm Prediction Center Overview" src="http://www.spc.noaa.gov/products/activity_loop.gif">
+								<img class="materialboxed" alt="Storm Prediction Center Overview" src="https://www.spc.noaa.gov/products/activity_loop.gif">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.spc.noaa.gov/" class="card-title">
+								<a href="https://www.spc.noaa.gov/" class="card-title">
 									Storm Prediction Center Overview</a>
 							</div>
 						</div>
@@ -120,10 +110,10 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Florida Radar Loop" src="http://images.intellicast.com/WxImages/RadarLoop/pie_None_anim.gif">
+								<img class="materialboxed" alt="Florida Radar Loop" src="https://radar.weather.gov/ridge/standard/KAMX_loop.gif">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.intellicast.com/National/Radar/Current.aspx?location=USFL0438&animate=true" class="card-title">
+								<a href="https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOm51bGwsImNlbnRlciI6Wy04MC40LDI1LjZdLCJ6b29tIjo3fX0%3D" class="card-title">
 									Florida Radar Loop</a>
 							</div>
 						</div>
@@ -134,10 +124,10 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Today's Predominant Weather" src="http://www.weather.gov/forecasts/graphical/images/conus/Wx1_conus.png">
+								<img class="materialboxed" alt="Today's Predominant Weather" src="https://graphical.weather.gov/images/conus/Wx1_conus.png">
 							</div>
 							<div class="card-content center">
-								<a href="http://www.weather.gov/forecasts/graphical/sectors/conus.php?element=Wx" class="card-title">
+								<a href="https://graphical.weather.gov/sectors/conus.php?element=Wx" class="card-title">
 									Today's Predominant Weather</a>
 							</div>
 						</div>
@@ -145,8 +135,8 @@
 					<div class="col m12 l6">
 						<div class="card">
 							<div class="card-image">
-								<img class="materialboxed" alt="Watches and Warnings"
-									src="https://forecast.weather.gov/wwamap/png/US.png">
+								<img class="materialboxed" alt="US Watches, Warnings &amp; Advisories"
+									src="https://www.spc.noaa.gov/products/wwa/wwa.gif">
 							</div>
 							<div class="card-content center">
 								<a href="https://www.spc.noaa.gov/products/wwa/" class="card-title">
@@ -160,10 +150,10 @@
 						<div class="col m12 l6">
 							<div class="card">
 								<div class="card-image">
-									<img class="materialboxed" alt="24hr Precipitation Forecast" src="http://www.wpc.ncep.noaa.gov/qpf/fill_94qwbg.gif">
+									<img class="materialboxed" alt="24hr Precipitation Forecast" src="https://www.wpc.ncep.noaa.gov/qpf/fill_94qwbg.gif">
 								</div>
 								<div class="card-content center">
-									<a href="http://www.wpc.ncep.noaa.gov/qpf/qpf2.shtml" class="card-title">
+									<a href="https://www.wpc.ncep.noaa.gov/qpf/qpf2.shtml" class="card-title">
 										24hr Precipitation Forecast</a>
 								</div>
 							</div>
@@ -171,10 +161,10 @@
 						<div class="col m12 l6">
 							<div class="card">
 								<div class="card-image">
-									<img class="materialboxed" alt="Tropical Weather Overview" src="https://api.weather.com/v2/maps/dynamic?apiKey=e1f10a1e78da46f5b10a1e78da96f525&geocode=30%2C-65&lod=4&h=768&w=1024&map=dark&product=seaSurfaceTemperature">
+									<img class="materialboxed" alt="Atlantic Tropical Weather Outlook (7-Day)" src="https://www.nhc.noaa.gov/xgtwo/two_atl_7d0.png">
 								</div>
 								<div class="card-content center">
-									<a href="http://www.wunderground.com/tropical/" class="card-title">
+									<a href="https://www.nhc.noaa.gov/" class="card-title">
 										Tropical Weather &amp; Hurricanes</a>
 								</div>
 							</div>
@@ -185,10 +175,10 @@
 						<div class="col m12 l6">
 							<div class="card">
 								<div class="card-image">
-									<img class="materialboxed" alt="African Dust Forecast" src="https://www.ospo.noaa.gov/data/aerosol/aerday.c.gif">
+									<img class="materialboxed" alt="Saharan / African Dust Forecast (CIMH)" src="https://www.cimh.edu.bb/dust/00Z/dust/WRFd1dust_87.png">
 								</div>
 								<div class="card-content center">
-									<a href="https://www.weather.gov/sju/dss_sal" class="card-title">
+									<a href="https://dafc.cimh.edu.bb/dust-prediction/" class="card-title">
 										African Dust Forecast</a>
 								</div>
 							</div>
@@ -196,11 +186,11 @@
 						<div class="col m12 l6">
 							<div class="card">
 								<div class="card-image">
-									<img class="materialboxed" alt="Current Pollen Count" src="http://i.cnn.net/cnn/.element/img/1.0/weather/accu/overall.png">
+									<img class="materialboxed" alt="Full-Disk Earth — GOES-East GeoColor" src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/1808x1808.jpg">
 								</div>
 								<div class="card-content center">
-									<a href="http://www.pollen.com/" class="card-title">
-										Current Pollen Count</a>
+									<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19" class="card-title">
+										Full-Disk Earth (GOES-East)</a>
 								</div>
 							</div>
 						</div>
@@ -210,17 +200,30 @@
 
 			</div>
 			<!-- /end .section.main -->
-			<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5.2/jquery.js"></script>
+
+			<footer class="footer center">
+				<p>
+					<a href="https://www.toddalbert.com/">toddalbert.com</a> &middot;
+					<a href="https://www.linkedin.com/in/toddalbert/">LinkedIn</a> &middot;
+					<a href="https://www.flickr.com/earthclimate">Flickr</a> &middot;
+					<a href="https://www.instagram.com/todd.albert/">Instagram</a>
+				</p>
+				<p>Built &amp; maintained by <a href="https://www.toddalbert.com/">Todd Albert</a>.
+					Imagery courtesy of NOAA / National Weather Service (public domain).</p>
+				<p>&copy; <span id="year">2026</span> Todd Albert &middot; toddsweather.com</p>
+			</footer>
+
+			<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.5.2/jquery.js"></script>
 
 		</div>
 		<!-- /end .inner -->
 	</div>
 	<!-- /end #page -->
-	<!-- Grab location to get local forecast -->
 	<script type="text/javascript">
 		$(document).ready(function () {
 			$('.materialboxed').materialbox();
 		});
+		document.getElementById('year').textContent = new Date().getFullYear();
 	</script>
 	<!-- Compiled and minified Materialize JavaScript -->
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/js/materialize.min.js"></script>
